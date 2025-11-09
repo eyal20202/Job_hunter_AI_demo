@@ -1,0 +1,85 @@
+credentials:
+  linkedin:
+    email: "user@example.com"
+    password: "super-secret-password"
+  alljobs:
+    cookies: "ALLJOBS_SESSION=..."
+  drushim:
+    cookies: "DRUSHIM_SESSION=..."
+  jobmaster:
+    cookies: "JOBMASTER_SESSION=..."
+  comeet:
+    api_token: "your-comeet-token"
+  indeed:
+    session_cookie: "indeed_session=..."
+
+search_settings:
+  keywords:
+    required:
+      - "Python"
+      - "Backend"
+      - "Developer"
+    preferred:
+      - "Django"
+      - "FastAPI"
+      - "AWS"
+      - "Docker"
+    exclude:
+      - "Junior"
+      - "Intern"
+      - "Student"
+    job_types:
+      - "Full-time"
+      - "היברידי"
+      - "Remote"
+    locations:
+      - "Tel Aviv"
+      - "תל אביב"
+      - "Herzliya"
+      - "הרצליה"
+      - "Remote"
+
+  filters:
+    min_salary: 0
+    experience_level:
+      - "Mid-level"
+      - "Senior"
+    job_types:
+      - "Full-time"
+    locations:
+      - "Israel"
+    posted_within_days: 14
+
+  platforms:
+    - linkedin
+    - alljobs
+    - drushim
+    - jobmaster
+    - comeet
+    - indeed
+    - remotive
+    - medulla
+    - startup_israel
+
+application_settings:
+  cv_path: "./documents/cv.pdf"
+  cover_letter_template: "./documents/cover_letter_template.txt"
+  auto_apply: false
+  min_match_score: 70
+  max_applications_per_day: 15
+  max_applications_per_run: 15
+
+browser_settings:
+  headless: true
+  user_agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"
+  page_load_timeout: 30
+
+automation_settings:
+  enabled: true
+  interval_minutes: 180
+  run_on_startup: true
+
+notifications:
+  email: "user@example.com"
+  send_daily_report: false
+
